@@ -1,0 +1,20 @@
+{
+  "name": "demes",
+  "package": "demes",
+  "version": "1.0.0",
+  "title": "مكتبة demes للغة APL",
+  "description": "مكتبة demes للغة APL. كلمات عربية للغة APL تلف حزمة demes.",
+  "entry": "demes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "demes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "demes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-demes"
+}
